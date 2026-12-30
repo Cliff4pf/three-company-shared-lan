@@ -3,20 +3,16 @@ Secure, segmented network design for three small companies sharing one office an
 
 **Problem**: Three small companies share an office and sit on the same flat LAN, connected wirelessly, with internet from a single ISP. Nothing separates them, so any device can see any other device. There is a need to logically separate the companies and to protect the network from both internal and external threats.
 
-**Current environment**
-| ITEM               |   DETAIL
-|--------------------|-----------------------------------  
-| Users              |	3 companies, 1 main desktop each, plus staff phones and some laptops              
-|--------------------|-----------------------------------
-| Internet           |  One ISP line, 40 Mbps (assumed; to be confirmed with the ISP)
-|--------------------|-----------------------------------
-| Network Gear        |  One ISP-supplied all-in-one router / access point / switch
-|--------------------|-----------------------------------
-| Shared resources   | One printer
-|--------------------|-----------------------------------
-| Power              | A few UPS units
-|--------------------|-----------------------------------
-| Environment        | 	Airport-area office (possible EMI)
+### Current environment
+
+| Item | Detail |
+|---|---|
+| Users | 3 companies, 1 main desktop each, plus staff phones and some laptops |
+| Internet | One ISP line, 40 Mbps (assumed; to be confirmed with the ISP) |
+| Network gear | One ISP-supplied all-in-one router / access point / switch |
+| Shared resources | One printer |
+| Power | A few UPS units |
+| Environment | Airport-area office (possible electromagnetic interference) |
 
 **Requirements**
 1. Each company can reach only its own devices and resources.
